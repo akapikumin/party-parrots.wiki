@@ -4,6 +4,7 @@
 
 ## プロジェクトのクローン後に開くファイル
 プロジェクトを開いた時に自動で以下の二つのファイルが開く
+
 app/java/res/layout/activity_main.xml
 ![image](https://user-images.githubusercontent.com/26346940/98756007-0612c400-240d-11eb-8fc3-86dde2582dd5.png)
 app/java/com.xample.partyprrots/MainActivity
@@ -11,5 +12,11 @@ app/java/com.xample.partyprrots/MainActivity
 
 ## アプリの起動
 ![image](https://user-images.githubusercontent.com/26346940/98755729-808f1400-240c-11eb-9b97-5e84265b68b3.png)
-
 画像ではPixel4 XLのAVDが選択されている。ここはAVDならなんでもいい。appの左にある金槌のボタンがビルド、AVD名の右にある再生ボタンがビルドして実行するボタン。
+
+## Androidアプリ開発の基本手順
+(1)よく編集するファイルは以下の三つ
+1. app/java/res/layoutフォルダのレイアウトXMLファイル
+2. javaフォルダの拡張子が.ktのファイル
+3. res/valuesのstring.xmlファイル
+開発においては、画面構成をXMLに、処理をKotlinクラス(.ktファイル)或いはJavaクラスに記述する。この1.と2.のXMLファイルとKotlinクラスのペアで一つの画面が作られる。この時、XMLファイルをレイアウトファイル、Kotlinクラスのことをアクティビティと呼び、Activityクラスを継承して作る。
