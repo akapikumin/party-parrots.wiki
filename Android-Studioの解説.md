@@ -19,4 +19,5 @@ app/java/com.xample.partyprrots/MainActivity
 1. app/java/res/layoutフォルダのレイアウトXMLファイル
 2. javaフォルダの拡張子が.ktのファイル
 3. res/valuesのstring.xmlファイル
+
 開発においては、画面構成をXMLに、処理をKotlinクラス(.ktファイル)或いはJavaクラスに記述する。この1.と2.のXMLファイルとKotlinクラスのペアで一つの画面が作られる。この時、XMLファイルをレイアウトファイル、Kotlinクラスのことをアクティビティと呼び、Activityクラスを継承して作る。
