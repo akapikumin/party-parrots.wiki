@@ -42,3 +42,9 @@ app/java/com.xample.partyprrots/MainActivity
 5. アプリを起動して動作確認をする
 
 この手順に従い、2.~5.を繰り返しながらアプリを完成させていく。
+
+# ビューとアクティビティ
+## ビューの基礎知識
+画面部品を並べてこれらの使い方を解説していく。
+![image](https://user-images.githubusercontent.com/26346940/98773685-c52aa780-242c-11eb-84ff-44126db571b8.png)
+(参照:Androidアプリ開発の教科書Kotlin対応　著作：斎藤新三)
