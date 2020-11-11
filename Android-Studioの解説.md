@@ -15,7 +15,7 @@ app/java/com.xample.partyprrots/MainActivity
 画像ではPixel4 XLのAVDが選択されている。ここはAVDならなんでもいい。appの左にある金槌のボタンがビルド、AVD名の右にある再生ボタンがビルドして実行するボタン。
 
 ## Androidアプリ開発の基本手順
-(1)よく編集するファイルは以下の三つ
+### (1)よく編集するファイルは以下の三つ
 1. app/java/res/layoutフォルダのレイアウトXMLファイル
 2. javaフォルダの拡張子が.ktのファイル
 3. res/valuesのstring.xmlファイル
@@ -26,7 +26,7 @@ app/java/com.xample.partyprrots/MainActivity
 <img width="1426" alt="スクリーンショット 2020-11-11 11 29 52" src="https://user-images.githubusercontent.com/26346940/98758077-3c524280-2411-11eb-8084-c5401b02e472.png">
 プロジェクト作成直後はapp_name、つまりアプリ名しか記述されていない。
 
-(2)アプリ開発手順のパターン
+### (2)アプリ開発手順のパターン
 
 (1)を踏まえると、Androidアプリの開発手順はある程度パターンかできる
 1. プロジェクトを作成する。
