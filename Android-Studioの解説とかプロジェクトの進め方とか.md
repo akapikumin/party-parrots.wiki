@@ -32,7 +32,7 @@ app/java/com.xample.partyprrots/MainActivity
 
 ### (2)アプリ開発手順のパターン
 
-(1)を踏まえると、Androidアプリの開発手順はある程度パターンかできる
+(1)を踏まえると、Androidアプリの開発手順はある程度パターンができる
 1. プロジェクトを作成する。
 2. string.xmlに表示文字列を記述する。
 3. レイアウトXMLに画面構成を記述する。
