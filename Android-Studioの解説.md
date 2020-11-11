@@ -21,3 +21,5 @@ app/java/com.xample.partyprrots/MainActivity
 3. res/valuesのstring.xmlファイル
 
 開発においては、画面構成をXMLに、処理をKotlinクラス(.ktファイル)或いはJavaクラスに記述する。この1.と2.のXMLファイルとKotlinクラスのペアで一つの画面が作られる。この時、XMLファイルをレイアウトファイル、Kotlinクラスのことをアクティビティと呼び、Activityクラスを継承して作る。
+
+アプリを開発していき様々な文字列を表示させる必要が出てくる。アプリ中で使われるこれらの文字列は、XMLファイルやKotilinのソースに直接記述せず、3.のstring.xmlに記述していく。これは別の言語に対応させたい場合に、別言語で記述されたstring.xmlを作成し、所定のフォルダ(日本語ならvalues-ja)に入れておくだけで、Android OSの言語設定に従ってOS側で自動的にstring.xmlを切り替えてくれる仕組みがあるからである。
