@@ -69,4 +69,3 @@ masterの作業内容に干渉しないように、新しいブランチを作�
     <string name="app_name">画面部品サンプル</string>
     <string name="tv_msg">お名前を入力してください</string>
 </resources>
-***
