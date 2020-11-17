@@ -52,6 +52,21 @@ app/java/com.xample.partyprrots/MainActivity
 (参照:Androidアプリ開発の教科書Kotlin対応　著作：斎藤新三)
 
 1-1,ラベルを画面に配置する
-(1)サンプル作成用のブランチを作成する。
+
+(1)画面サンプル用のブランチを作成する。
+
+masterの作業内容に干渉しないように、新しいブランチを作成してください。
 > git branch ViewSample
 
+> git checkout ViewSample
+
+(2)strings.xmlに文字列情報を追加する
+まず、res/vakues/strings.xmlを以下のように書き換える。
+
+***
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">画面部品サンプル</string>
+    <string name="tv_msg">お名前を入力してください</string>
+</resources>
+***
