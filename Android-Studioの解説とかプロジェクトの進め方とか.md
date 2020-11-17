@@ -100,3 +100,4 @@ activity_main.xmlはxmlファイルなのでテキストでも編集すること
 
 </LinearLayout>
 ```
+
