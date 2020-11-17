@@ -75,3 +75,5 @@ masterの作業内容に干渉しないように、新しいブランチを作�
 次に、res/layout/activity_main.xmlを編集する。
 
 <img width="230" alt="スクリーンショット 2020-11-18 6 45 23" src="https://user-images.githubusercontent.com/26346940/99454436-c2b6d900-2969-11eb-8851-d7149135665f.png">
+
+activity_main.xmlはxmlファイルなのでテキストでも編集することができる。画面右上の三つのモードでテキストモード、スプリットモード(テキストモードとデザインモードの半々)、デザインモードを切り替えることができる。
