@@ -62,10 +62,8 @@ masterの作業内容に干渉しないように、新しいブランチを作�
 
 (2)strings.xmlに文字列情報を追加する
 まず、res/vakues/strings.xmlを以下のように書き換える。
-
-***
-<?xml version="1.0" encoding="utf-8"?>
+`<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">画面部品サンプル</string>
     <string name="tv_msg">お名前を入力してください</string>
-</resources>
+</resources>`
