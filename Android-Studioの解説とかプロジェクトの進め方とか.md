@@ -69,3 +69,9 @@ masterの作業内容に干渉しないように、新しいブランチを作�
     <string name="tv_msg">お名前を入力してください</string>
 </resources>
 ```
+
+(3)レイアウトを編集する
+
+次に、res/layout/activity_main.xmlを編集する。
+
+<img width="230" alt="スクリーンショット 2020-11-18 6 45 23" src="https://user-images.githubusercontent.com/26346940/99454436-c2b6d900-2969-11eb-8851-d7149135665f.png">
